@@ -84,12 +84,6 @@ scikit-learn
 pip install pandas numpy matplotlib scikit-learn
 ```
 
-Or install from requirements file:
-
-```bash
-pip install -r requirements.txt
-```
-
 ## Usage
 
 1. Clone or download this repository
